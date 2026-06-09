@@ -1,0 +1,53 @@
+[
+  {
+    "id": "q-basic-unit-001",
+    "chapterId": "chapter-02",
+    "title": "기본단위의 예",
+    "theory": "면적(m2), 속도(m/s), 밀도(kg/m3) 등은 공조냉동 계산에서 자주 쓰는 기본 물리량 표현이다.",
+    "answer": "면적(m2), 속도(m/s), 밀도(kg/m3)",
+    "distractors": ["전압(V), 전류(A), 저항(ohm)", "몰농도(mol/L), 점도(Pa·s), 조도(lx)", "마력(HP), 냉동톤(RT), 칼로리(cal)"],
+    "keywords": ["면적", "속도", "밀도"],
+    "blankLevel": 1,
+    "stats": {
+      "attempts": 0,
+      "correct": 0,
+      "wrong": 0,
+      "lastSolvedAt": null,
+      "lastDurationSeconds": null
+    }
+  },
+  {
+    "id": "q-derived-unit-001",
+    "chapterId": "chapter-02",
+    "title": "유도단위의 정의",
+    "theory": "유도단위는 기본 단위를 조합하여 만든 단위이다.",
+    "answer": "기본 단위를 조합하여 만든 단위",
+    "distractors": ["국가 표준에서 임의로 정한 독립 단위", "온도만을 표시하기 위한 전용 단위", "계측기 눈금에 따라 달라지는 단위"],
+    "keywords": ["기본 단위", "조합", "만든 단위"],
+    "blankLevel": 1,
+    "stats": {
+      "attempts": 0,
+      "correct": 0,
+      "wrong": 0,
+      "lastSolvedAt": null,
+      "lastDurationSeconds": null
+    }
+  },
+  {
+    "id": "q-atmospheric-pressure-001",
+    "chapterId": "chapter-02",
+    "title": "표준 대기압 단위",
+    "theory": "1기압 = 1[atm] = 1.0332[kg/cm2] = 760[mmHg] = 10.33[mH2O] = 1.01325[bar] = 101325[N/m2] = 101325[Pa] = 14.7[lb/in2]",
+    "answer": "1[atm], 1.0332[kg/cm2], 760[mmHg], 10.33[mH2O], 1.01325[bar], 101325[Pa], 14.7[lb/in2]",
+    "distractors": ["1[atm], 0.76[mmHg], 10.33[bar], 101325[kg/cm2]", "1[atm], 760[mH2O], 1.0332[Pa], 14.7[bar]", "1[atm], 10.33[mmHg], 760[kg/cm2], 101325[bar]"],
+    "keywords": ["1[atm]", "760[mmHg]", "101325[Pa]"],
+    "blankLevel": 1,
+    "stats": {
+      "attempts": 0,
+      "correct": 0,
+      "wrong": 0,
+      "lastSolvedAt": null,
+      "lastDurationSeconds": null
+    }
+  }
+]
